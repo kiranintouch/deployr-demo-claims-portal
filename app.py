@@ -3,7 +3,7 @@ from flask import Flask, jsonify
 import PIL
 
 app = Flask(__name__)
-VERSION = os.environ.get("APP_VERSION", "1")
+VERSION = os.environ.get("APP_VERSION", "2")
 
 @app.get("/")
 def index():
