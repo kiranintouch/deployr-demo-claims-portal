@@ -14,4 +14,4 @@ def healthz():
     return jsonify(status="ok")
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=8080)
+    app.run(host=os.environ.get("HOST", "127.0.0.1"), port=8080)  # gunicorn serves in the container
